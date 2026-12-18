@@ -1,0 +1,4 @@
+interface:
+  display_name: "Protector LLM Skill"
+  short_description: "Scan Windows for malware and review remote access risks"
+  default_prompt: "Use $protector-llm-skill to check my Windows PC for threats and explain the findings."
